@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import Mascot from '../components/Mascot';
 import Bubble from '../components/Bubble';
 import Typewriter from '../components/Typewriter';
@@ -75,6 +76,9 @@ export default function Landing() {
       <footer className="footer">
         <Mascot mood="idle" size={32} />
         <p className="footer-text text-caption">potom v1.0</p>
+        <Link to="/privacy" className="footer-link text-caption">
+          privacy
+        </Link>
       </footer>
     </main>
   );

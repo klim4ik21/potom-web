@@ -120,6 +120,14 @@
   letter-spacing: 0.5px;
 }
 
+.footer-link {
+  transition: color 0.2s ease-in-out;
+}
+
+.footer-link:hover {
+  color: var(--text-secondary);
+}
+
 @media (max-width: 560px) {
   .hero,
   .just-write,
