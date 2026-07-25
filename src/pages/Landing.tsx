@@ -74,11 +74,20 @@ export default function Landing() {
       </Reveal>
 
       <footer className="footer">
-        <Mascot mood="idle" size={32} />
         <p className="footer-text text-caption">potom v1.0</p>
-        <Link to="/privacy" className="footer-link text-caption">
-          privacy
-        </Link>
+        <div className="footer-links">
+          <Link to="/roadmap" className="footer-link text-caption">
+            roadmap
+          </Link>
+          <span className="footer-dot text-caption">·</span>
+          <Link to="/support" className="footer-link text-caption">
+            support
+          </Link>
+          <span className="footer-dot text-caption">·</span>
+          <Link to="/privacy" className="footer-link text-caption">
+            privacy
+          </Link>
+        </div>
       </footer>
     </main>
   );

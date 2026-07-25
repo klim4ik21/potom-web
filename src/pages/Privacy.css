@@ -2,7 +2,7 @@
   width: 100%;
   max-width: 640px;
   margin: 0 auto;
-  padding: 64px 24px 96px;
+  padding: 64px 24px calc(96px + env(safe-area-inset-bottom));
   display: flex;
   flex-direction: column;
 }
@@ -61,6 +61,24 @@
 
 @media (max-width: 560px) {
   .privacy {
-    padding: 48px 20px 72px;
+    padding: 48px 20px calc(72px + env(safe-area-inset-bottom));
+  }
+}
+
+@media (max-width: 380px) {
+  .privacy {
+    padding: 40px 16px calc(56px + env(safe-area-inset-bottom));
+  }
+
+  .privacy-back {
+    margin-bottom: 24px;
+  }
+
+  .privacy-header {
+    margin-bottom: 24px;
+  }
+
+  .privacy-sections {
+    gap: 22px;
   }
 }
