@@ -1,0 +1,58 @@
+.bubble-drag-wrapper {
+  display: inline-flex;
+  cursor: grab;
+  touch-action: none;
+}
+
+.bubble-drag-wrapper.bubble-drag-active {
+  cursor: grabbing;
+}
+
+.bubble {
+  position: relative;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 10px;
+  background: radial-gradient(
+      circle at 30% 25%,
+      rgba(255, 255, 255, 0.16),
+      rgba(255, 255, 255, 0.02) 55%,
+      rgba(0, 0, 0, 0) 70%
+    ),
+    rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--border);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  box-shadow: inset 0 0 14px rgba(255, 255, 255, 0.06);
+  animation-name: bubble-drift;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+  flex-shrink: 0;
+  transition: border-color 0.2s ease-in-out;
+}
+
+.bubble-dragging {
+  border-color: var(--border-active);
+}
+
+.bubble-label {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.85);
+  line-height: 1.3;
+}
+
+@keyframes bubble-drift {
+  0% {
+    transform: translate(0, 0);
+  }
+  50% {
+    transform: translate(var(--drift-x), -14px);
+  }
+  100% {
+    transform: translate(0, 0);
+  }
+}

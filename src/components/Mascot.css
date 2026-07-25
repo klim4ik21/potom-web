@@ -1,0 +1,38 @@
+.mascot {
+  position: relative;
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+.mascot svg {
+  display: block;
+  shape-rendering: crispEdges;
+}
+
+.mascot-float {
+  animation: mascot-float 3.2s ease-in-out infinite;
+}
+
+.mascot-bounce {
+  animation: mascot-bounce 0.6s ease-in-out infinite;
+}
+
+@keyframes mascot-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes mascot-bounce {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-14px);
+  }
+}
