@@ -20,10 +20,15 @@ export default function Landing() {
           className="hero-perks"
           items={['unlimited bubbles', 'write it down, let it go', "pop when it's done"]}
         />
-        <a href="#" className="cta-link" aria-label="download potom on the app store">
+        <a
+          href="https://apps.apple.com/app/id6793655945"
+          className="cta-link"
+          aria-label="download potom on the app store"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
           <PillButton>download on the app store</PillButton>
         </a>
-        <span className="cta-caption text-caption">coming soon</span>
       </section>
 
       <Reveal className="just-write-reveal">
