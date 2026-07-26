@@ -1,8 +1,9 @@
+import type { ReactNode } from 'react';
 import { Link } from 'react-router-dom';
 import Mascot from '../components/Mascot';
 import './Privacy.css';
 
-const SECTIONS = [
+const SECTIONS: Array<{ title: string; body: ReactNode }> = [
   {
     title: 'what is processed',
     body: 'Tasks, notes, and thoughts you create in the app are stored solely on your device. The developer has no access to them.',
@@ -13,7 +14,30 @@ const SECTIONS = [
   },
   {
     title: 'network',
-    body: 'The app does not send data to external servers.',
+    body: 'The app does not send your content to any external server. It stays on your device.',
+  },
+  {
+    title: 'purchases',
+    body: (
+      <>
+        Potom Plus is an auto-renewable subscription. Payments are processed by Apple
+        through the App Store — we never see or store your payment details. Purchase and
+        subscription status are handled by Apple and are subject to{' '}
+        <a
+          href="https://www.apple.com/legal/privacy/"
+          className="privacy-contact-link"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Apple's Privacy Policy
+        </a>
+        .
+      </>
+    ),
+  },
+  {
+    title: 'calendar',
+    body: "If you turn on calendar sync, the tasks you choose are written to your own Apple Calendar on your device. This stays within your Apple account and is not sent to us.",
   },
   {
     title: 'notifications',
@@ -25,7 +49,7 @@ const SECTIONS = [
   },
   {
     title: 'deleting your data',
-    body: 'Deleting the app permanently removes all data.',
+    body: "Deleting the app permanently removes all data stored on your device. To cancel a subscription, use the App Store settings on your device.",
   },
 ];
 
@@ -39,7 +63,7 @@ export default function Privacy() {
       <div className="privacy-header">
         <Mascot mood="idle" size={56} />
         <h1 className="privacy-title text-hero">privacy</h1>
-        <p className="privacy-updated text-caption">last updated: july 24, 2026</p>
+        <p className="privacy-updated text-caption">last updated: july 26, 2026</p>
       </div>
 
       <p className="privacy-lede text-body">Potom does not collect personal data.</p>
@@ -61,6 +85,10 @@ export default function Privacy() {
           </p>
         </section>
       </div>
+
+      <Link to="/terms" className="privacy-terms-link text-caption">
+        terms of use
+      </Link>
     </main>
   );
 }

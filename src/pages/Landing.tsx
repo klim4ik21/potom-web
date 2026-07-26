@@ -92,6 +92,10 @@ export default function Landing() {
           <Link to="/privacy" className="footer-link text-caption">
             privacy
           </Link>
+          <span className="footer-dot text-caption">·</span>
+          <Link to="/terms" className="footer-link text-caption">
+            terms
+          </Link>
         </div>
       </footer>
     </main>

@@ -59,6 +59,16 @@
   color: var(--text-primary);
 }
 
+.privacy-terms-link {
+  align-self: center;
+  margin-top: 48px;
+  transition: color 0.2s ease-in-out;
+}
+
+.privacy-terms-link:hover {
+  color: var(--text-secondary);
+}
+
 @media (max-width: 560px) {
   .privacy {
     padding: 48px 20px calc(72px + env(safe-area-inset-bottom));
